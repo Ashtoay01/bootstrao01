@@ -1,0 +1,22 @@
+.my-carousel,
+.my-carousel .carousel-inner,
+.my-carousel .carousel-item {
+  height: 500px;
+  width: 500px; /* Set your desired fixed height here */
+}
+
+.my-carousel .carousel-item img {
+  height: 100%;
+  width: 100%; /* Ensures the image takes the full width of the container */
+  object-fit: cover; /* Ensures the image covers the area while maintaining aspect ratio */
+  object-position: center; /* Centers the image within the container */
+}
+
+.cards{
+  gap: 5px;
+  height: 100%;
+}
+.card img{
+    height: 50%;
+}
+
